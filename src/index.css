@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+  }
+}
+
+.font-display {
+  font-family: 'Syne', 'Space Grotesk', sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.glass-card {
+  background: rgba(15, 15, 15, 0.75);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(255, 95, 31, 0.6);
+  box-shadow: 0px 8px 30px rgba(255, 95, 31, 0.18);
+}
+
+.outer-glow-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.outer-glow-hover:hover {
+  box-shadow: 0px 10px 35px rgba(255, 95, 31, 0.25);
+  border-color: rgba(255, 95, 31, 0.5);
+}
+
+.orange-glow-pulse {
+  box-shadow: 0 0 15px #FF5F1F;
+}
+
+/* Vertical Writing Mode Utility */
+.vertical-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF5F1F;
+}
+
